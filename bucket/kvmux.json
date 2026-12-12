@@ -1,12 +1,12 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Low-latency KVM viewer for USB capture and CH9329 control",
   "homepage": "https://github.com/nerdneilsfield/KVMux",
   "license": "MIT,GPL-2.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nerdneilsfield/KVMux/releases/download/v0.1.2/kvmux-v0.1.2-windows-x64.zip",
-      "hash": "424949d2e70123263a637ea9e39234a92f923cb62376239886d976b70f0c344b"
+      "url": "https://github.com/nerdneilsfield/KVMux/releases/download/v0.1.3/kvmux-v0.1.3-windows-x64.zip",
+      "hash": "a9ed7080daf43da454618dec0cae7fe87867931919610d4d073d3f8630ec8701"
     }
   },
   "bin": ["bin\\kvmux.exe", "bin\\kvmux-relay.exe"],
