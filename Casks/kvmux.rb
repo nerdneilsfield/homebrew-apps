@@ -1,6 +1,6 @@
 cask "kvmux" do
-  version "0.1.3"
-  sha256 "e603da6ea42f1a8f6774cce2c1f545c360fce7e1ccfa438a53c88dd8ade1f98c"
+  version "1.0.4"
+  sha256 "ae0a2aeba773536bbaafcb1138ccd69e5314fd043592e15a40ca4c6c3287ff45"
 
   url "https://github.com/nerdneilsfield/KVMux/releases/download/v#{version}/kvmux-v#{version}-macos-arm64.zip"
   name "KVMux"
