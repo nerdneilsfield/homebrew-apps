@@ -1,21 +1,21 @@
 {
-    "version": "0.2.1",
+    "version": "0.2.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nerdneilsfield/Aumbry/releases/download/v0.2.1/Aumbry_0.2.1_windows_amd64.zip",
+            "url": "https://github.com/nerdneilsfield/Aumbry/releases/download/v0.2.2/Aumbry_0.2.2_windows_amd64.zip",
             "bin": [
                 "aumbry.exe",
                 "aumbry-server.exe"
             ],
-            "hash": "b760990de2e7db9ea94c3052a45d2556418a0ca9e19c3deaf9ea97cd0a23e4bf"
+            "hash": "93060fe3371df6bf9943355e8abdc30882eafc995ed8582eae64ff8876338f18"
         },
         "arm64": {
-            "url": "https://github.com/nerdneilsfield/Aumbry/releases/download/v0.2.1/Aumbry_0.2.1_windows_arm64.zip",
+            "url": "https://github.com/nerdneilsfield/Aumbry/releases/download/v0.2.2/Aumbry_0.2.2_windows_arm64.zip",
             "bin": [
                 "aumbry.exe",
                 "aumbry-server.exe"
             ],
-            "hash": "3155b2aaba0b6c385f5b072a2abf69db2a2ef2da155340000f3194121dba56b9"
+            "hash": "43ee753a4b39ee5f5aa266f7536ac5bb901c3c516d5c75be9ebbe8a799664055"
         }
     },
     "homepage": "https://github.com/nerdneilsfield/Aumbry",
