@@ -4,21 +4,21 @@ cask "praxis-remote" do
 
   on_macos do
     on_arm do
-      sha256 "ed643480e18287000c3834194284fdefbca405d3aeb3a2f2afe2d219b1176eb2"
+      sha256 "50755fa86764868726ae31d382a4f6371e782787ed5080b704e9cc25fffe887c"
       url "https://github.com/nerdneilsfield/praxis/releases/download/v#{version}/praxis-remote-#{version}-macos-aarch64.tar.gz"
     end
     on_intel do
-      sha256 "d0fceaa8f2dda59b5e43d014a411164ffef604f8fa1d9401c37a9d752670341a"
+      sha256 "bad7f1febfc3a2b92c2fee52647ed504d7c90aaa2c9723df74c282b3a7a8a82f"
       url "https://github.com/nerdneilsfield/praxis/releases/download/v#{version}/praxis-remote-#{version}-macos-x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "dc7454ed5d0c66548bc3f5a5ebbd1870e57e0fdba7d1af6260a4631fc28f7786"
+      sha256 "6802b72123d1b22e46053d4f25ca5e1f0eff303ffac917c91e45a380d35a6a7a"
       url "https://github.com/nerdneilsfield/praxis/releases/download/v#{version}/praxis-remote-#{version}-linux-aarch64.tar.gz"
     end
     on_intel do
-      sha256 "6fbafdd891913c8ac5b14113f54e45463571702e52b1491dff2c8c32fdceb86a"
+      sha256 "ba13f46ded98865d1e59adf918f0453bc07c003aa5eab5e082ae47ad79d723b4"
       url "https://github.com/nerdneilsfield/praxis/releases/download/v#{version}/praxis-remote-#{version}-linux-x86_64.tar.gz"
     end
   end

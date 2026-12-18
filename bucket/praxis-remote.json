@@ -6,7 +6,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/nerdneilsfield/praxis/releases/download/v0.4.5/praxis-remote-0.4.5-windows-x86_64.zip",
-      "hash": "28841171bb2dbd2639b73a2cad9138567db433893bac5f0d0172e8c2e0b51b1b"
+      "hash": "e63ae40763ca47f4333a3cac8a7470e1221226082e55fdac2f8433bd8fc49f2e"
     }
   },
   "bin": "praxis-remote.exe"

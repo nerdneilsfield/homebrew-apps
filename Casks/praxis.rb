@@ -4,21 +4,21 @@ cask "praxis" do
 
   on_macos do
     on_arm do
-      sha256 "af6233b003b95c6a732cfcabd4f4c193bff8b3756d63210c62762cefbb7f83cf"
+      sha256 "9b6644b2b8044b71295965ed23ff569c9342c5dabaf7299a712e3576d5b931e4"
       url "https://github.com/nerdneilsfield/praxis/releases/download/v#{version}/praxis-#{version}-macos-aarch64.tar.gz"
     end
     on_intel do
-      sha256 "67482a71fad005574ecf9ac5c54eaebed448e996cce078385dcfc3effe86a5ea"
+      sha256 "3ca65edd9254fcf7be34bfa4c0592b3d0ac84cbc2a50e3e8c054947fa900e3b8"
       url "https://github.com/nerdneilsfield/praxis/releases/download/v#{version}/praxis-#{version}-macos-x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "fac2881e51825ae7b7bed777c549e028a0fe9556ccb07dfa2e0ae888d5effa74"
+      sha256 "695c97b6ebd0727e6d7bfd7b8251328facd3f65918e1a6824492d644ff0b22d1"
       url "https://github.com/nerdneilsfield/praxis/releases/download/v#{version}/praxis-#{version}-linux-aarch64.tar.gz"
     end
     on_intel do
-      sha256 "8d09e02dc6c50c55dc247c00cc54b5184b12c174a7bd885f632db0767bab6d81"
+      sha256 "4bfce5facdf846f73e80029c57c3235b79e46a9eb5ed05157d8324522dcee182"
       url "https://github.com/nerdneilsfield/praxis/releases/download/v#{version}/praxis-#{version}-linux-x86_64.tar.gz"
     end
   end
