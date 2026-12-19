@@ -1,7 +1,7 @@
 class Kvmux < Formula
   desc "Low-latency KVM viewer for USB capture and CH9329 control"
   homepage "https://github.com/nerdneilsfield/KVMux"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
 
   depends_on :linux
@@ -9,12 +9,12 @@ class Kvmux < Formula
   depends_on "libusb"
 
   on_intel do
-    url "https://github.com/nerdneilsfield/KVMux/releases/download/v0.1.4/kvmux-v0.1.4-linux-brew-x64.tar.gz"
-    sha256 "fa1cf87a00e9530fcedafc50f2fd1c88668d0e239b68434bb7904ceb3ee853da"
+    url "https://github.com/nerdneilsfield/KVMux/releases/download/v0.1.5/kvmux-v0.1.5-linux-brew-x64.tar.gz"
+    sha256 "70c27d0decac41be9ab5d5f1ab8bfcf45e6a9f8b35baa2925369eb3bcb0941ac"
   end
   on_arm do
-    url "https://github.com/nerdneilsfield/KVMux/releases/download/v0.1.4/kvmux-v0.1.4-linux-brew-arm64.tar.gz"
-    sha256 "21e3a61a0e98d683bf4141bcfb019549e801ce8560255f9c9416160f15a462ed"
+    url "https://github.com/nerdneilsfield/KVMux/releases/download/v0.1.5/kvmux-v0.1.5-linux-brew-arm64.tar.gz"
+    sha256 "0cba4cdf59cc48a567cd73173b4a90a5f5ba761e0032c5164e0e6d8a762749dd"
   end
 
   def install
