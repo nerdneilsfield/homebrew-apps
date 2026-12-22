@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "Thin SSH client for Praxis coding agents",
   "homepage": "https://github.com/nerdneilsfield/praxis",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nerdneilsfield/praxis/releases/download/v0.7.0/praxis-remote-0.7.0-windows-x86_64.zip",
-      "hash": "a44bd247db71adbc430b0362d04d737a7270fe1c1f0aa5254e69deddeca567a6"
+      "url": "https://github.com/nerdneilsfield/praxis/releases/download/v0.7.1/praxis-remote-0.7.1-windows-x86_64.zip",
+      "hash": "16d233f850f72b75463488dbc4128931270579f4d7ad0f64515338c3ffa8b5e5"
     }
   },
   "bin": "praxis-remote.exe"
