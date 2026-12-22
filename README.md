@@ -35,6 +35,8 @@ scoop install nerdneilsfield/<包名>
 | [llm-to-anthropic](https://github.com/nerdneilsfield/llm-to-anthropic) | 把 LLM 接口转换成 Anthropic API | macOS / Linux / Windows |
 | [napm](https://github.com/nerdneilsfield/newapi-multi-website-manager) | 在一个网页里管理多个 new-api 站点 | macOS / Linux / Windows |
 | [praxis](https://github.com/nerdneilsfield/praxis) | 面向编程智能体的通用运行环境，带 daemon、TUI 和常驻的 shell 与 Python 会话 | macOS / Linux |
+| [praxis-remote](https://github.com/nerdneilsfield/praxis) | Praxis 的轻量 SSH 客户端（含 TUI 与 Web 网关） | macOS / Linux / Windows |
+| [praxis-desktop](https://github.com/nerdneilsfield/praxis) | Praxis 桌面端工作台（本机 daemon + 远端 SSH/直连） | macOS / Linux / Windows |
 | [prompts-web](https://github.com/nerdneilsfield/prompts-web) | 自托管的 Prompt 库与优化工作台 | macOS / Linux / Windows |
 | [rsshub-gateway](https://github.com/nerdneilsfield/RSSHub-Gateway) | 让 RSSHub 和 Upvote RSS 在高负载下保持稳定的网关 | macOS / Linux / Windows |
 | [shlogin](https://github.com/nerdneilsfield/shlogin) | 登录上海科技大学校园网的命令行工具 | macOS / Linux / Windows |
