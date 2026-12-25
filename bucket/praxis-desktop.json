@@ -1,12 +1,12 @@
 {
-  "version": "0.7.6",
+  "version": "0.7.7",
   "description": "Desktop workbench for Praxis coding agents",
   "homepage": "https://github.com/nerdneilsfield/praxis",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nerdneilsfield/praxis/releases/download/v0.7.6/praxis-desktop-0.7.6-windows-x64.exe#/dl.7z",
-      "hash": "377285b2ffe6918a50aeab9b99b70f17e401e021108852c69e8e06ea4788c926",
+      "url": "https://github.com/nerdneilsfield/praxis/releases/download/v0.7.7/praxis-desktop-0.7.7-windows-x64.exe#/dl.7z",
+      "hash": "af24114d99726346cbd837d219d5248a02691879f1f262eb6a4cd0316ea73cbb",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Force -Recurse -ErrorAction SilentlyContinue"
